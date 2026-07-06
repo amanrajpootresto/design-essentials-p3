@@ -1,0 +1,154 @@
+{
+  "project": {
+    "name": "Design Essentials Final Forest Green Website",
+    "type": "Interior design website mockup",
+    "status": "HTML/CSS implementation"
+  },
+  "business": {
+    "name": "Design Essentials",
+    "industry": "Interior design, architecture support and turnkey execution",
+    "description": "Delhi NCR interior design studio for residential and commercial projects.",
+    "services": [
+      "Residential interiors",
+      "Commercial interiors",
+      "Office interiors",
+      "Turnkey execution",
+      "Renovation",
+      "Space planning",
+      "Custom furniture"
+    ],
+    "targetAudience": [
+      "Homeowners",
+      "Apartment owners",
+      "Office owners",
+      "Retail businesses",
+      "Restaurants",
+      "Clinics",
+      "Hospitality spaces"
+    ],
+    "targetLocations": [
+      "Delhi",
+      "Gurgaon",
+      "Noida",
+      "Greater Noida",
+      "Faridabad",
+      "Ghaziabad"
+    ],
+    "primaryConversion": "Book consultation / send project enquiry"
+  },
+  "brand": {
+    "selectedDesign": "Forest Green and Linen Gallery Minimal",
+    "personality": [
+      "premium",
+      "organic",
+      "material-focused",
+      "calm",
+      "architectural"
+    ],
+    "colors": {
+      "paper": "#F1EEE5",
+      "surface": "#DCD7C9",
+      "ink": "#17352D",
+      "accent": "#8E6B47",
+      "footer": "#102720"
+    },
+    "typography": {
+      "headings": "Cormorant Garamond",
+      "body": "Inter"
+    }
+  },
+  "website": {
+    "pages": [
+      "Home",
+      "About",
+      "What We Do",
+      "Showcase",
+      "Project Detail",
+      "Process",
+      "Contact"
+    ],
+    "routes": [
+      "index.html",
+      "about.html",
+      "what-we-do.html",
+      "showcase.html",
+      "project-sandstone-residence.html",
+      "process.html",
+      "contact.html"
+    ],
+    "features": [
+      "CSS-only mobile navigation",
+      "CSS-only project filters",
+      "responsive layout",
+      "lead form mockup",
+      "case study template"
+    ],
+    "technology": [
+      "HTML",
+      "CSS"
+    ],
+    "responsive": true
+  },
+  "assets": {
+    "provided": [
+      "logo4.webp from previous mockup package"
+    ],
+    "temporary": [
+      "Unsplash interior images"
+    ],
+    "required": [
+      "real project photos",
+      "before/after photos",
+      "verified testimonials",
+      "brand assets",
+      "service details",
+      "company facts"
+    ]
+  },
+  "content": {
+    "verified": [
+      "Brand name",
+      "Delhi NCR focus",
+      "Pitampura address and public contact details from previous context"
+    ],
+    "unverified": [
+      "project examples",
+      "durations",
+      "team details",
+      "statistics"
+    ],
+    "missing": [
+      "final project portfolio",
+      "client proof",
+      "founder/team biographies",
+      "awards",
+      "warranty terms"
+    ]
+  },
+  "decisions": {
+    "approved": [
+      "Forest Green and Linen palette",
+      "Gallery Minimal layout direction",
+      "pure HTML/CSS implementation"
+    ],
+    "pending": [
+      "final photography",
+      "content verification",
+      "backend form integration",
+      "production SEO metadata"
+    ]
+  },
+  "limitations": [
+    "No JavaScript search",
+    "No backend form processing",
+    "Temporary imagery",
+    "Static project data"
+  ],
+  "nextSteps": [
+    "Replace images with real projects",
+    "Verify all claims",
+    "Connect forms",
+    "Add CMS/backend",
+    "Add analytics and SEO schema"
+  ]
+}
